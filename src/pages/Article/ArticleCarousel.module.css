@@ -1,0 +1,82 @@
+.carouselWrapper {
+    position: relative;
+    width: 100%;
+    height: 38rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  
+  .carouselTrack {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    perspective: 1400px;
+  }
+  
+  /* การ์ดหลัก */
+  .card {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 75%;
+    transform-style: preserve-3d;
+  
+    transform:
+      translateX(calc(var(--offset) * 55%))
+      translateY(-50%)
+      scale(calc(1 - var(--abs-offset) * 0.15))
+      rotateY(calc(var(--offset) * -10deg));
+  
+    opacity: calc(1 - var(--abs-offset) * 0.35);
+    filter: blur(calc(var(--abs-offset) * 1.8px));
+  
+    transition:
+      transform 0.8s cubic-bezier(.22,.61,.36,1),
+      opacity 0.6s ease,
+      filter 0.6s ease;
+  
+    z-index: calc(100 - var(--abs-offset));
+  }
+  
+  /* คุมการคลิก */
+  .active {
+    pointer-events: auto;
+  }
+  
+  .inactive {
+    pointer-events: none;
+  }
+  
+  /* ปุ่ม */
+  .navLeft,
+  .navRight {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 200;
+  
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: none;
+  
+    font-size: 2.4rem;
+    color: #fff;
+    background: rgba(0,0,0,0.45);
+    cursor: pointer;
+    backdrop-filter: blur(8px);
+  
+    transition: all 0.3s ease;
+  }
+  
+  .navLeft { left: 24px; }
+  .navRight { right: 24px; }
+  
+  .navLeft:hover,
+  .navRight:hover {
+    background: rgba(190, 11, 11, 0.85);
+    transform: translateY(-50%) scale(1.1);
+  }
+  

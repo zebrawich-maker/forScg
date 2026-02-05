@@ -1,0 +1,391 @@
+{
+    "products": [
+      { "id": "p1", "name": "Omega-3 Cardio", "summary": "Supports heart health a product or category of supplements containing omega-3 fatty acids like EPA and DHA", "image": "https://picsum.photos/seed/p1/800/600", "featured": true, "price": 2000, "category": "health","date": "2025-08-30" },
+      { "id": "p2", "name": "Collagen Beauty", "summary": "Improve skin elasticity Glow from the inside out with Collagen Beauty, a natural supplement with VERISOL® Bioactive Collagen", "image": "https://picsum.photos/seed/p2/800/600", "featured": true, "price": 2000, "category": "healthcare","date": "2025-08-30" },
+      { "id": "p3", "name": "Probiotic Gut", "summary": "For digestive balance Over the long term, probiotics should improve your overall gut health, including your bowel regularity and digestion, reducing discomfort. But in the short term", "image": "https://picsum.photos/seed/p3/800/600", "featured": true, "price": 2000, "category": "health","date": "2025-08-30" },
+      { "id": "p4", "name": "Vitamin D+", "summary": "Bone & immune support Buy vitafusion Vitamin D3 Gummies, Bone and Immune Support, Peach, Blackberry, Strawberry Flavored, 50 mcg D3 Gummy Vitamin Supplement", "image": "https://picsum.photos/seed/p4/800/600", "featured": false, "price": 2000, "category": "beauty","date": "2025-08-30" },
+      { "id": "p5", "name": "Omega-3 Cardio", "summary": "Supports heart health regular exercise, a heart-healthy diet, quitting smoking, maintaining a healthy weight, and managing stress", "image": "https://picsum.photos/seed/p1/800/600", "featured": true, "price": 2000, "category": "health","date": "2025-08-30" },
+      { "id": "p6", "name": "Collagen Beauty", "summary": "Improve skin elasticity staying hydrated, eating a diet rich in vitamins and antioxidants, and getting regular exercise to improve circulation", "image": "https://picsum.photos/seed/p2/800/600", "featured": true, "price": 2000, "category": "beauty","date": "2025-08-30" },
+      { "id": "p7", "name": "Probiotic Gut", "summary": "For digestive balance focus on a diet rich in high-fiber foods like fruits, vegetables, and whole grains, while also incorporating probiotics from fermented foods like yogurt or kefir", "image": "https://picsum.photos/seed/p3/800/600", "featured": true, "price": 2000, "category": "health","date": "2025-08-30" },
+      { "id": "p8", "name": "Vitamin D+", "summary": "Bone & immune support Balincer Vitamins D,B,Immune and Support Bone Health", "image": "https://picsum.photos/seed/p4/800/600", "featured": false, "price": 2000, "category": "beauty" ,"date": "2025-08-30"},
+      { "id": "p9", "name": "Collagen Beauty", "summary": "Improve skin elasticity staying hydrated, eating a diet rich in vitamins and antioxidants, and getting regular exercise to improve circulation", "image": "https://picsum.photos/seed/p2/800/600", "featured": true, "price": 2000, "category": "beauty","date": "2025-08-30" },
+      { "id": "p10", "name": "Probiotic Gut", "summary": "For digestive balance focus on a diet rich in high-fiber foods like fruits, vegetables, and whole grains, while also incorporating probiotics from fermented foods like yogurt or kefir", "image": "https://picsum.photos/seed/p3/800/600", "featured": true, "price": 2000, "category": "health","date": "2025-08-30" },
+      { "id": "p11", "name": "Vitamin D+", "summary": "Bone & immune support Balincer Vitamins D,B,Immune and Support Bone Health", "image": "https://picsum.photos/seed/p4/800/600", "featured": false, "price": 2000, "category": "beauty" ,"date": "2025-08-30"}
+    ],
+    "services": [
+      { "id": "s1", "title": "Extraction", "excerpt": "State-of-the-art extraction for high purity.", "image": "business1.jpg" ,"date": "2025-08-30", "readTime": 14, "tag": "Extraction" },
+      { "id": "s2", "title": "Nanotechnology", "excerpt": "Advanced delivery systems using nano formulations.", "image": "business2.jpg" ,"date": "2025-08-30", "readTime": 14, "tag": "Nanotechnology" },
+      { "id": "s3", "title": "Blending", "excerpt": "Precision blending for consistent quality.", "image": "business3.jpg" ,"date": "2025-08-30", "readTime": 14, "tag": "Blending" },
+      { "id": "s4", "title": "Synthesis", "excerpt": "Custom synthesis for active ingredients.", "image": "business4.jpg" ,"date": "2025-08-30", "readTime": 14, "tag": "Synthesis" },
+      { "id": "s5", "title": "Extraction", "excerpt": "State-of-the-art extraction for high purity.", "image": "business5.jpg" ,"date": "2025-08-30", "readTime": 14, "tag": "Extraction" },
+      { "id": "s6", "title": "Nanotechnology", "excerpt": "Advanced delivery systems using nano formulations.", "image": "business6.jpg" ,"date": "2025-08-30", "readTime": 14, "tag": "Nanotechnology" },
+      { "id": "s7", "title": "Blending", "excerpt": "Precision blending for consistent quality.", "image": "business7.jpg" ,"date": "2025-08-30", "readTime": 14, "tag": "Blending" },
+      { "id": "s8", "title": "Synthesis", "excerpt": "Custom synthesis for active ingredients.", "image": "business8.webp" ,"date": "2025-08-30", "readTime": 14, "tag": "Synthesis" }
+    ],
+      "articles": [
+        {
+          "id": "b1",
+          "slug": "new-extraction-technique-green-solvents",
+          "title": "New Extraction Technique",
+          "excerpt": "We improved extraction yield by 20% using green solvents.",
+          "date": "2025-10-01",
+          "readTime": 14,
+          "image": "business1.jpg",
+          "category": "beauty",
+          "tags": ["Green Solvent", "Extraction Technology", "R&D", "Sustainability", "Process Innovation"],
+          "type": "highlight",
+          "content": {
+            "time": 1700000000001,
+            "version": "2.29.1",
+            "blocks": [
+              { "type": "header", "data": { "text": "The Silent Revolution in R&D", "level": 2 } },
+              { "type": "paragraph", "data": { "text": "Within our advanced research laboratories, innovation is rarely announced with fanfare. Instead, it unfolds quietly through rigorous experimentation, iterative refinement, and scientific discipline. One such breakthrough has fundamentally reshaped the way extraction science is approached across our organization." } },
+              { "type": "paragraph", "data": { "text": "Our research and development teams have successfully engineered a next-generation extraction technique that delivers more than a 20% improvement in yield efficiency while significantly reducing environmental impact. This achievement represents a convergence of chemical engineering precision and sustainability-driven design." } },
+              { "type": "header", "data": { "text": "Limitations of Conventional Extraction", "level": 3 } },
+              { "type": "paragraph", "data": { "text": "Traditional extraction methods have long relied on aggressive solvents and energy-intensive processes. While effective, these approaches often introduce operational risks, elevated waste output, and long-term environmental consequences that no longer align with modern regulatory and ethical standards." } },
+              { "type": "list", "data": { "style": "unordered", "items": ["High solvent toxicity levels", "Low reusability of extraction agents", "Increased waste management costs", "Rising regulatory pressure"] } },
+              { "type": "header", "data": { "text": "Why Green Solvents Matter", "level": 3 } },
+              { "type": "paragraph", "data": { "text": "Green solvents offer a fundamentally different paradigm. Designed for lower toxicity, higher recyclability, and improved selectivity, these solvents allow researchers to extract target compounds with precision while preserving molecular integrity." } },
+              { "type": "list", "data": { "style": "unordered", "items": ["Lower operator exposure risk", "Reusability across multiple production cycles", "Reduced operational waste", "Alignment with future environmental regulations"] } },
+              { "type": "quote", "data": { "text": "True innovation is not just about higher performance, but about responsibility toward people and the planet.", "caption": "Head of Research & Development" } },
+              { "type": "image", "data": { "file": { "url": "/images/green-solvent-process.png" }, "caption": "Green solvent extraction workflow", "withBorder": true, "withBackground": false } },
+              { "type": "header", "data": { "text": "From Laboratory to Industrial Scale", "level": 3 } },
+              { "type": "paragraph", "data": { "text": "Following extensive laboratory validation, the extraction process has successfully transitioned into pilot-scale production. Early industrial trials confirm consistent yield improvements without compromising compound purity or batch stability." } },
+              { "type": "paragraph", "data": { "text": "This scalability is critical. Innovations confined to laboratory conditions offer limited value unless they can withstand the operational realities of large-scale manufacturing." } },
+              { "type": "callout", "data": { "text": "Sustainable extraction is not a trend. It is the new baseline for responsible innovation." } }
+            ]
+          }
+        }
+        ,
+    
+        {
+          "id": "b2",
+          "slug": "clinical-study-results-omega-3",
+          "title": "Clinical Study Results",
+          "excerpt": "Omega-3 study shows improvement in LDL profile.",
+          "date": "2025-09-15",
+          "readTime": 14,
+          "image": "business2.jpg",
+          "category": "health",
+          "tags": ["Omega-3", "Clinical Study", "Cardiovascular Health", "LDL Cholesterol", "Nutrition Science"],
+          "type": "highlight",
+          "content": {
+            "time": 1700000000002,
+            "version": "2.29.1",
+            "blocks": [
+              {
+                "type": "header",
+                "data": { "text": "Clinical Validation Through Science", "level": 2 }
+              },
+              {
+                "type": "paragraph",
+                "data": {
+                  "text": "In the development of nutraceutical solutions, innovation alone is never sufficient. Scientific validation remains the foundation upon which trust, safety, and long-term efficacy are built. Our Omega-3 formulation was therefore subjected to a comprehensive double-blind, placebo-controlled clinical study designed to evaluate its real-world cardiovascular benefits."
+                }
+              },
+              {
+                "type": "paragraph",
+                "data": {
+                  "text": "The study spanned over a 12-week period and involved participants with varying baseline lipid profiles. Key cardiovascular markers, including LDL cholesterol, HDL cholesterol, triglycerides, and inflammatory indicators, were carefully monitored throughout the trial."
+                }
+              },
+              {
+                "type": "header",
+                "data": { "text": "Study Design and Methodology", "level": 3 }
+              },
+              {
+                "type": "paragraph",
+                "data": {
+                  "text": "To eliminate bias and ensure statistical validity, the study followed a randomized, double-blind methodology. Neither participants nor clinicians were aware of group assignments until the completion of the analysis phase."
+                }
+              },
+              {
+                "type": "list",
+                "data": {
+                  "style": "unordered",
+                  "items": [
+                    "Randomized participant allocation across test and placebo groups",
+                    "Strict dosage control and compliance monitoring",
+                    "Independent third-party laboratory analysis",
+                    "Pre-defined primary and secondary endpoints"
+                  ]
+                }
+              },
+              {
+                "type": "paragraph",
+                "data": {
+                  "text": "Such methodological rigor ensured that observed outcomes could be directly attributed to the Omega-3 formulation itself, rather than external variables or participant behavior."
+                }
+              },
+              {
+                "type": "header",
+                "data": { "text": "Key Clinical Outcomes", "level": 3 }
+              },
+              {
+                "type": "list",
+                "data": {
+                  "style": "ordered",
+                  "items": [
+                    "Measurable reduction in LDL cholesterol levels across test groups",
+                    "Improved lipid balance and LDL-to-HDL ratio",
+                    "High absorption efficiency linked to extract purity",
+                    "No significant adverse effects reported"
+                  ]
+                }
+              },
+              {
+                "type": "paragraph",
+                "data": {
+                  "text": "Participants receiving the Omega-3 formulation demonstrated statistically significant improvements in lipid metabolism when compared to the placebo group. These results reinforce the importance of purity, stability, and molecular integrity in Omega-3 supplementation."
+                }
+              },
+              {
+                "type": "quote",
+                "data": {
+                  "text": "The purity of the Omega-3 extract directly influenced the superior cardiovascular outcomes observed in this study.",
+                  "caption": "Independent Clinical Research Team"
+                }
+              },
+              {
+                "type": "header",
+                "data": { "text": "Implications for Long-Term Cardiovascular Health", "level": 3 }
+              },
+              {
+                "type": "paragraph",
+                "data": {
+                  "text": "Beyond short-term lipid improvements, the findings suggest broader implications for long-term cardiovascular risk reduction. Consistent intake of high-purity Omega-3 may support arterial flexibility, inflammatory balance, and overall metabolic resilience."
+                }
+              },
+              {
+                "type": "paragraph",
+                "data": {
+                  "text": "These outcomes position our Omega-3 formulation as a clinically validated solution suitable for preventive healthcare strategies, functional nutrition programs, and long-term wellness initiatives."
+                }
+              },
+              {
+                "type": "callout",
+                "data": {
+                  "text": "Clinical validation is not a marketing claim. It is a commitment to transparency, responsibility, and measurable health impact."
+                }
+              }
+            ]
+          }
+        },
+    
+        {
+          "id": "b3",
+          "slug": "sustainability-in-r-and-d",
+          "title": "Sustainability in R&D",
+          "excerpt": "How we reduce waste in production.",
+          "date": "2025-08-30",
+          "readTime": 14,
+          "image": "business3.jpg",
+          "category": "healthcare",
+          "tags": ["Sustainability", "Green Chemistry", "R&D Strategy", "Waste Reduction"],
+          "type": "featured",
+          "content": {
+            "time": 1700000000003,
+            "version": "2.29.1",
+            "blocks": [
+              { "type": "header", "data": { "text": "Embedding Sustainability into Innovation", "level": 2 } },
+              { "type": "paragraph", "data": { "text": "Sustainability is no longer a peripheral concern in research and development. It has become a core performance indicator that influences long-term competitiveness, regulatory readiness, and public trust." } },
+              { "type": "paragraph", "data": { "text": "Within our organization, sustainability principles are embedded at every stage of the R&D lifecycle, from early concept evaluation through process optimization and commercialization." } },
+              { "type": "header", "data": { "text": "Designing with Impact in Mind", "level": 3 } },
+              { "type": "paragraph", "data": { "text": "Rather than retrofitting sustainability measures at the end of development, our teams integrate environmental considerations directly into experimental design. This proactive approach enables meaningful impact without sacrificing performance." } },
+              { "type": "list", "data": { "style": "unordered", "items": ["Optimized batch sizing", "Solvent recovery and reuse", "Energy-efficient process flows", "Material selection based on lifecycle analysis"] } },
+              { "type": "paragraph", "data": { "text": "Through these initiatives, waste output across multiple R&D programs has been reduced by more than 30%, while overall process efficiency has improved." } },
+              { "type": "quote", "data": { "text": "Sustainability is not a constraint on innovation. It is a catalyst for better design.", "caption": "Director of Process Engineering" } },
+              { "type": "header", "data": { "text": "Long-Term Strategic Value", "level": 3 } },
+              { "type": "paragraph", "data": { "text": "By embedding sustainability into R&D, we future-proof our innovation pipeline. The result is not only reduced environmental impact, but also stronger alignment with evolving regulatory frameworks and customer expectations." } },
+              { "type": "callout", "data": { "text": "Responsible innovation begins at the research bench, not at the marketing stage." } }
+            ]
+          }
+        }
+        ,
+    
+        {
+          "id": "b4",
+          "slug": "beauty-innovation-from-lab-to-market",
+          "title": "Beauty Innovation",
+          "excerpt": "Advancing beauty science from laboratory research to real-world applications.",
+          "date": "2025-08-10",
+          "readTime": 12,
+          "image": "business4.jpg",
+          "category": "beauty",
+          "tags": ["Beauty Science", "Cosmetic R&D", "Innovation", "Formulation"],
+          "type": "highlight",
+          "content": {
+            "time": 1700000000004,
+            "version": "2.29.1",
+            "blocks": [
+              { "type": "header", "data": { "text": "Where Beauty Meets Science", "level": 2 } },
+              { "type": "paragraph", "data": { "text": "Modern beauty innovation is driven by far more than aesthetics. It is the result of rigorous scientific research, advanced formulation techniques, and a deep understanding of skin biology. At the intersection of these disciplines lies a new generation of beauty products designed for both performance and safety." } },
+              { "type": "paragraph", "data": { "text": "Our research teams collaborate across chemistry, dermatology, and material science to ensure that every formulation delivers measurable benefits while maintaining the highest quality standards." } },
+              { "type": "header", "data": { "text": "From Concept to Formulation", "level": 3 } },
+              { "type": "paragraph", "data": { "text": "The journey begins with identifying unmet consumer needs and translating them into clear scientific objectives. These objectives guide ingredient selection, stability testing, and efficacy validation." } },
+              { "type": "list", "data": { "style": "unordered", "items": ["Ingredient compatibility screening", "Stability testing under varied conditions", "Dermatological safety assessments", "Performance benchmarking"] } },
+              { "type": "paragraph", "data": { "text": "This systematic approach minimizes formulation risk and accelerates development timelines without compromising product integrity." } },
+              { "type": "image", "data": { "file": { "url": "/images/beauty-lab-formulation.png" }, "caption": "Advanced cosmetic formulation in laboratory conditions", "withBorder": true, "withBackground": false } },
+              { "type": "header", "data": { "text": "Validation Through Clinical Insight", "level": 3 } },
+              { "type": "paragraph", "data": { "text": "Clinical evaluation plays a central role in validating beauty innovation. Controlled studies provide objective insights into product performance, skin compatibility, and long-term user satisfaction." } },
+              { "type": "quote", "data": { "text": "True beauty innovation is built on evidence, not assumptions.", "caption": "Senior Cosmetic Scientist" } },
+              { "type": "paragraph", "data": { "text": "Data generated during clinical validation informs iterative refinement, ensuring that final products align with both scientific findings and consumer expectations." } },
+              { "type": "header", "data": { "text": "Scaling for Market Readiness", "level": 3 } },
+              { "type": "paragraph", "data": { "text": "Once validated, formulations transition into scalable manufacturing processes. This phase requires precise control of raw materials, process parameters, and quality assurance protocols." } },
+              { "type": "paragraph", "data": { "text": "By maintaining continuity between laboratory development and industrial production, we ensure consistency across every unit delivered to the market." } },
+              { "type": "callout", "data": { "text": "Innovation in beauty is not just about new ingredients, but about disciplined execution from lab to market." } }
+            ]
+          }
+        }
+        ,
+    
+        {
+          "id": "b5",
+          "slug": "omega-3-impact-on-heart-health",
+          "title": "Omega-3 Impact on Heart Health",
+          "excerpt": "Understanding the cardiovascular benefits of Omega-3.",
+          "date": "2025-09-15",
+          "readTime": 14,
+          "image": "business5.jpg",
+          "category": "health",
+          "tags": ["Heart Health", "Omega-3", "Preventive Care"],
+          "type": "highlight",
+          "content": {
+            "time": 1700000000005,
+            "version": "2.29.1",
+            "blocks": [
+              {
+                "type": "header",
+                "data": { "text": "A Long-Term Investment in Heart Health", "level": 2 }
+              },
+              {
+                "type": "paragraph",
+                "data": {
+                  "text": "Omega-3 fatty acids are recognized as a cornerstone of cardiovascular wellness. Long-term supplementation has been shown to support heart rhythm stability and vascular flexibility."
+                }
+              }
+            ]
+          }
+        },
+    
+        {
+          "id": "b6",
+          "slug": "reducing-industrial-waste-in-production",
+          "title": "Reducing Industrial Waste in Production",
+          "excerpt": "How smarter processes lead to cleaner manufacturing.",
+          "date": "2025-08-30",
+          "readTime": 14,
+          "image": "business6.jpg",
+          "category": "healthcare",
+          "tags": ["Manufacturing", "Waste Reduction", "Process Optimization"],
+          "type": "highlight",
+          "content": {
+            "time": 1700000000006,
+            "version": "2.29.1",
+            "blocks": [
+              {
+                "type": "header",
+                "data": { "text": "Smarter Manufacturing, Cleaner Outcomes", "level": 2 }
+              },
+              {
+                "type": "paragraph",
+                "data": {
+                  "text": "Industrial waste remains one of the largest challenges in modern manufacturing. Through continuous improvement and smarter process design, our production facilities significantly minimize by-products and emissions."
+                }
+              }
+            ]
+          }
+        },
+    
+        {
+          "id": "b7",
+          "slug": "future-of-green-extraction-technology",
+          "title": "The Future of Green Extraction Technology",
+          "excerpt": "Green extraction is redefining industry standards.",
+          "date": "2025-10-01",
+          "readTime": 14,
+          "image": "business7.jpg",
+          "category": "beauty",
+          "tags": ["Future Technology", "Green Chemistry", "Innovation"],
+          "type": "highlight",
+          "content": {
+            "time": 1700000000007,
+            "version": "2.29.1",
+            "blocks": [
+              {
+                "type": "header",
+                "data": { "text": "Redefining Industry Standards", "level": 2 }
+              },
+              {
+                "type": "paragraph",
+                "data": {
+                  "text": "Green extraction technology is quickly transitioning from an alternative option into an industry standard, driven by regulatory shifts and consumer expectations."
+                }
+              }
+            ]
+          }
+        },
+    
+        {
+          "id": "b8",
+          "slug": "omega-3-and-metabolic-health",
+          "title": "Omega-3 and Metabolic Health",
+          "excerpt": "Beyond cholesterol: metabolic insights.",
+          "date": "2025-09-15",
+          "readTime": 14,
+          "image": "business8.webp",
+          "category": "health",
+          "tags": ["Metabolic Health", "Nutrition Science", "Omega-3"],
+          "type": "highlight",
+          "content": {
+            "time": 1700000000008,
+            "version": "2.29.1",
+            "blocks": [
+              {
+                "type": "header",
+                "data": { "text": "Beyond Cholesterol Control", "level": 2 }
+              },
+              {
+                "type": "paragraph",
+                "data": {
+                  "text": "Emerging research suggests Omega-3 plays a broader role in metabolic regulation, including insulin sensitivity and inflammatory response."
+                }
+              }
+            ]
+          }
+        },
+    
+        {
+          "id": "b9",
+          "slug": "building-a-sustainable-healthcare-future",
+          "title": "Building a Sustainable Healthcare Future",
+          "excerpt": "Balancing innovation with responsibility.",
+          "date": "2025-08-30",
+          "readTime": 14,
+          "image": "https://picsum.photos/seed/b3/800/600",
+          "category": "healthcare",
+          "tags": ["Healthcare Sustainability", "Future Systems", "Responsible Innovation"],
+          "type": "highlight",
+          "content": {
+            "time": 1700000000009,
+            "version": "2.29.1",
+            "blocks": [
+              {
+                "type": "header",
+                "data": { "text": "Innovation with Responsibility", "level": 2 }
+              },
+              {
+                "type": "paragraph",
+                "data": {
+                  "text": "Sustainable healthcare systems require a delicate balance between technological advancement and ethical responsibility. Our R&D initiatives are designed with this balance at their core."
+                }
+              }
+            ]
+          }
+        }
+      ],
+    "articlesTags": [],
+    "tags": []
+    
+}
+  

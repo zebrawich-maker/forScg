@@ -1,0 +1,286 @@
+@import "@/styles/theme.css";
+/* --- 1. Reading Progress Bar --- */
+.progressBar {
+  position: absolute; /* เริ่มต้นที่ขอบล่างของ Hero */
+  top: 65vh; 
+  left: 0;
+  height: 5px;
+  background: linear-gradient(90deg, #6366f1, #a855f7, #ec4899);
+  z-index: 1000;
+  transition: width 0.1s ease-out;
+}
+
+/* เมื่อเลื่อนพ้นรูป จะมาติดบนสุด (สูงกว่า Navbar z-index 1030) */
+.stickyBar {
+  position: fixed;
+  top: 70px;
+  z-index: 2000;
+}
+
+.wrapper {
+  background-color: #f5f8fa;
+  min-height: 100vh;
+}
+
+/* --- 2. Hero Section (Full Width) --- */
+.heroSection {
+  position: relative;
+  width: 100%;
+  height: 65vh;
+  min-height: 500px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  color: white;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.8) 100%);
+}
+
+.heroContent {
+  position: relative;
+  z-index: 2;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 20px 60px;
+  width: 100%;
+}
+.topHeadContent{
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: auto;
+  margin-bottom: 1rem;
+  gap:1rem;
+}
+/* --- 3. Typography & UI Elements --- */
+.backBtn {
+  display: inline-flex;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: .2rem .5rem;
+  border-radius: 100px;
+  font-weight: 600;
+  font-size: .8rem;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.backBtn:hover {
+  background: var(--ns-primary);
+  border: 2px solid var(--ns-primary-hover);
+  color: rgb(255, 255, 255);
+  transform: translateX(-8px);
+}
+
+.categoryTag {
+  display: inline-block;
+  background: #f16363;
+  color: white;
+  padding: .3rem .6rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: clamp(2.5rem, 6vw, 4.2rem); /* 2. Typography Scale */
+  line-height: 1.1;
+  font-weight: 900;
+  margin-bottom: 24px;
+}
+.titleContent{
+  font-size: 3rem;
+  text-align: left;
+}
+
+.meta {
+  display: flex;
+  gap: .5rem;
+  font-size: .9rem;
+  opacity: 0.9;
+}
+
+/* --- 4. Main Layout (1180px) --- */
+.container {
+  max-width: 1180px;
+  margin: 1rem auto;
+  padding: 1rem 1rem;
+  border-radius: 24px;
+  background-color: rgb(255, 255, 255);
+}
+
+.mainLayout {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 60px;
+}
+
+/* 4. Content Readability (740px & Line Height 1.9) */
+.articleContent {
+  max-width: 740px;
+  font-size: 1.25rem;
+  line-height: 1.9;
+  color: #334155;
+}
+
+.articleContent p {
+  margin-bottom: 2rem;
+}
+
+/* Sidebar */
+.sidebar {
+  position: sticky;
+  top: 40px;
+  height: fit-content;
+}
+
+.sideHeading {
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #f1f5f9;
+  padding-bottom: 10px;
+}
+
+.sideCard {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.sideCard img {
+  width: 90px;
+  height: 90px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* Comment Section */
+.commentSection {
+  margin-top: 80px;
+  padding: 40px;
+  background: #f8fafc;
+  border-radius: 30px;
+}
+
+.commentInput {
+  width: 100%;
+  padding: 20px;
+  border: 2px solid #e2e8f0;
+  border-radius: 15px;
+  margin: 20px 0;
+  font-family: inherit;
+  font-size: 1rem;
+  outline: none;
+}
+
+.commentInput:focus {
+  border-color: #6366f1;
+}
+
+/* Related Articles Section */
+.relatedSection {
+  margin-top: 100px;
+  padding-top: 60px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.relatedGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.relatedCard {
+  text-decoration: none;
+  color: inherit;
+}
+
+.relatedCard img {
+  width: 100%;
+  height: 240px;
+  border-radius: 20px;
+  object-fit: cover;
+  margin-bottom: 15px;
+  transition: transform 0.4s ease;
+}
+
+.relatedCard:hover img {
+  transform: translateY(-10px);
+}
+
+.containerUser {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #242424;
+  margin:2rem 0rem;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.authorInfo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.name {
+  font-weight: 500;
+  color: #242424;
+}
+
+.followBtn {
+  background-color: transparent;
+  border: 1px solid #757575;
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.followBtn:hover {
+  border-color: #242424;
+  background-color: rgba(0, 0, 0, 0.03);
+}
+
+.metaUser {
+  color: #6b6b6b;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+}
+
+.dot {
+  margin: 0 8px;
+}
+
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .mainLayout { grid-template-columns: 1fr; }
+  .sidebar { display: none; }
+  .relatedGrid { grid-template-columns: repeat(2, 1fr); }
+}

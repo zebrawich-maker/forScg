@@ -1,0 +1,21 @@
+:root{
+    --ns-primary: #cf2727; /* deep green */
+    --ns-primary-hover:#eb9d9d;
+    --ns-secondary: rgba(226, 95, 95, 0.473);
+    --ns-accent: #09619b;  /* coffee brown */
+    --ns-muted: #6c757d;
+    --ns-bg: #ffffff;
+    --ns-badge-health: #125797;
+    --ns-badge-healthcare: #125797;
+    --ns-badge-beauty: #125797;
+    --ns-radius: 6px;
+    --ns-card-shadow: 0 8px 24px rgba(11,92,75,0.08);
+    --ns-transition: 240ms cubic-bezier(.2,.9,.2,1);
+    /* skeleton */
+    --skeleton-base: #ececec;
+    --skeleton-highlight: #f6f6f6;
+    --skeleton-angle: 90deg;
+    --skeleton-duration: 1.2s;
+    --skeleton-radius: 8px;
+  }
+  

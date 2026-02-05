@@ -1,0 +1,80 @@
+.footer {
+    width: 100%;
+    background: linear-gradient(
+      180deg,
+      rgba(19, 81, 139, 0.95),
+      rgba(12, 59, 102, 0.98)
+    );
+    backdrop-filter: blur(6px);
+    color: white;
+    padding: 3.5rem 1.5rem 2rem;
+    box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.12);
+  }
+  
+  .container {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2.4rem;
+  }
+  
+  .col {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+  
+  .brand {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 0.4px;
+  }
+  
+  .desc {
+    font-size: 0.95rem;
+    color: rgba(255,255,255,0.82);
+    line-height: 1.45;
+  }
+  
+  .colTitle {
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 0.7rem;
+    color: #cfe6ff;
+  }
+  
+  .list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .link {
+    color: rgba(255,255,255,0.9);
+    text-decoration: none;
+    font-size: 0.95rem;
+    padding: 4px 0;
+    transition: all 160ms ease;
+  }
+  
+  .link:hover {
+    color: #ffffff;
+    transform: translateX(4px);
+  }
+  
+  .info {
+    color: rgba(220,235,255,0.9);
+    font-size: 0.92rem;
+  }
+  
+  .bottom {
+    text-align: center;
+    margin-top: 2.2rem;
+    padding-top: 1.4rem;
+    font-size: 0.85rem;
+    color: rgba(240, 248, 255, 0.7);
+    border-top: 1px solid rgba(255,255,255,0.15);
+  }
+  

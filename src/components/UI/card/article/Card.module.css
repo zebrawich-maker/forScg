@@ -1,0 +1,291 @@
+/* Import ฟอนต์สวยๆ */
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;500;700&family=Quicksand:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap');
+
+
+/* --- 1. Container หลัก --- */
+.cardContainer {
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  /* ✨ FIXED: บังคับใช้สีเขียวหลักของ Card */
+ 
+  border-radius: 16px;
+  background: white;
+  overflow: hidden;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  margin: 0rem;
+  padding: 0 !important;
+}
+
+.cardContainer:hover {
+  transform: translateY(-10px) rotate(1deg); /* ลอยขึ้นและเอียงนิดๆ */
+  box-shadow: 
+  0 20px 40px -12px rgba(118, 15, 15, 0.25),
+  0 8px 16px -8px rgba(118, 15, 15, 0.541);
+}
+.linkCard{
+  text-decoration: none;
+}
+
+/* --- 2. ส่วนรูปภาพ --- */
+.imageWrapper {
+  position: relative;
+  height: 65%;
+  
+  width: 100%;
+  overflow: hidden;
+  
+  z-index: 1;
+}
+
+.cardImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.cardContainer:hover .cardImage {
+  transform: scale(1.1);
+}
+.cardBottom{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;;
+  flex-direction: row;
+  margin-top: auto;
+}
+.overlayGradient {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.floatingBadge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: rgba(255, 255, 255, 0.95);
+  color: #760f0f; 
+  padding: 6px 14px;
+  border-radius: 100px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  backdrop-filter: blur(4px);
+}
+
+/* --- 3. ส่วนเนื้อหา (Content Wrapper) --- */
+
+.contentWrapper {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1; 
+  gap: 0rem;
+
+  z-index: 2;
+  height: 40%;  
+  /* ✨ FIXED: บังคับใช้ Gradient สีเขียว */
+  padding-bottom: 1.5rem !important;
+  border-bottom-left-radius: 24px;
+  border-bottom-right-radius: 24px;
+  padding: .85rem !important;   
+  padding-top: auto !important;  
+}
+.contentWrapper > :last-child {
+  margin-top: auto !important;
+}
+.cardRow {
+  flex-direction: row;
+  min-height: 12rem;
+}
+
+/* รูปด้านซ้าย */
+.cardRow .imageWrapper {
+  width: 58%;
+  height: 100%;
+}
+
+/* เนื้อหาด้านขวา */
+.cardRow .contentWrapper {
+  width: 58%;
+  height: 100%;
+  margin-top: 0;
+  border-radius: 0 24px 24px 0;
+}
+.cardRow .metaData {
+  font-size: clamp(.45rem, .55rem, .65rem) !important;
+}
+.cardRow .premiumButton {
+ 
+}
+.desc-normal {
+  
+}
+.desc-narrow .cardBottom{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;;
+  flex-direction: column;
+}
+.desc-compact .premiumButton {
+  height: 2rem;
+  width: 3.5rem;
+  padding: 1.4rem 0;
+}
+.desc-compact .cardBottom{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;;
+  flex-direction: row;
+}
+
+.contentWrapper.desc-wide{ 
+  padding: .5rem !important;   
+  padding-bottom: .5rem !important; 
+  margin-top: -1px !important; 
+  padding-top:.5rem !important; 
+  padding-bottom: .5rem !important; 
+}
+.desc-wide .cardDesc {
+  margin: 0;
+}
+.desc-verywide {
+  
+}
+.contentWrapper.desc-verywide{ 
+  flex-direction: row; 
+}
+.desc-verywide .cardBottom{
+  display: none;
+}
+.desc-verywide .datetime{
+  display: block;
+}
+.desc-verywide .viewMore{
+  display: block;
+  margin-left: auto;
+}
+.desc-verywide .viewMore .premiumButton{
+  height: 4.5rem;
+  width: 3rem;
+}
+.desc-small .cardDesc{
+  display: none;
+}
+.desc-small .cardTitle{
+  font-size: 1.5rem;
+}
+.desc-small .premiumButton{
+  display: none;
+}
+.desc-verySmall .cardDesc{
+  display: none;
+}
+.desc-verySmall .cardTitle{
+  font-size: 1rem;
+}
+.desc-verySmall .premiumButton{
+  display: none;
+}
+.cardContainer:has(.desc-verySmall) .floatingBadge{
+  font-size: .6rem;
+}
+.cardContainer:has(.desc-verySmall){
+  border-radius: 8px;
+}
+
+.desc-big .cardDesc{
+  
+}
+.desc-big .cardTitle{
+  font-size: 2.5rem;
+  font-weight: 400;
+}
+.desc-big .premiumButton{
+  
+}
+.cardTitle {
+  font-size: 1.9rem;
+  font-weight: 400;
+  /* ✨ FIXED: บังคับใช้สีขาว */
+  color: #000000 !important; 
+  line-height: 1.3;
+  margin-bottom: 0.2rem;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.cardDesc {
+  font-size: 0.9rem;
+  /* ✨ FIXED: บังคับใช้สีอ่อน */
+  color: #000000 !important; 
+  line-height: 1.6;
+  font-weight: 400;
+  margin: .2rem;
+}
+.datetime{
+  display: none;
+}
+.viewMore{
+  display: none;
+}
+
+/* --- 4. Meta Data --- */
+.metaData {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  width: auto;
+  gap: 1px;
+  font-size: clamp(.5rem, .65rem, .65rem) !important;
+  /* ✨ FIXED: บังคับใช้สีอ่อน */
+  color: #000000 !important; 
+  font-weight: 500;
+}
+
+.divider {
+  width: 4px;
+  height: 4px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+}
+
+/* --- 5. Footer & Button --- */
+.cardFooter {
+  /* ✨ FIXED: ปรับ padding ให้เข้ากับโครงสร้างที่ใช้ CSS Module */
+  padding: 0 0 0 0 !important; 
+}
+
+.premiumButton {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ffffff !important;
+  color: #a51414!important;
+  border: 1.5px solid rgb(228, 19, 19); 
+  border-radius: 12px;
+  padding: 10px 0;
+  height: 2rem;
+  width: 5rem;
+  font-weight: 700;
+  font-size: 0.7rem;
+  
+  transition: all 0.3s ease;
+}
+
+.premiumButton:hover {
+  background: #c21717 !important; 
+  color: #ffffff !important;
+  transform: translateX(5px);
+  box-shadow: 0 6px 20px rgba(118, 15, 15, 0.6) !important;
+}

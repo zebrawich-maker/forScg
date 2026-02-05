@@ -1,0 +1,111 @@
+/* ===============================
+   Article Container
+================================ */
+.articleContainer {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem;
+    font-family: Inter, system-ui, sans-serif;
+  }
+  
+  /* ===============================
+     Headings
+  ================================ */
+  .articleHeading {
+    letter-spacing: -0.02em;
+    margin: 3rem 0 1.25rem;
+    text-align: left;
+  }
+  
+  .articleHeadingLevel2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    text-align: left;
+  }
+  
+  .articleHeadingLevel3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #7a0f0f;
+    text-align: left;
+  }
+  
+  /* ===============================
+     Paragraph
+  ================================ */
+  .articleParagraph {
+    font-size: 1.05rem;
+    line-height: 1.9;
+    margin-bottom: 1.75rem;
+    color: #2b2b2b;
+    text-align: left;
+  }
+  
+  /* ===============================
+     Quote
+  ================================ */
+  .articleQuote {
+    border-left: 4px solid #7a0f0f;
+    background: linear-gradient(90deg, #fff5f5, #ffffff);
+    padding: 1.5rem 2rem;
+    margin: 3rem 0;
+    font-style: italic;
+    text-align: left;
+  }
+  
+  .articleQuoteFooter {
+    margin-top: 0.75rem;
+    font-size: 0.85rem;
+    opacity: 0.7;
+  }
+  
+  /* ===============================
+     List
+  ================================ */
+  .articleList {
+    padding-left: 1.5rem;
+    margin: 2rem 0;
+    text-align: left;
+  }
+  
+  .articleListItem {
+    margin-bottom: 0.35rem;
+  }
+  
+  .articleListItem::marker {
+    color: #7a0f0f;
+  }
+  
+  /* ===============================
+     Image
+  ================================ */
+  .articleImage {
+    margin: 3rem 0;
+    text-align: center;
+  }
+  
+  .articleImageImg {
+    max-width: 100%;
+    border-radius: 14px;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12);
+  }
+  
+  .articleImageCaption {
+    margin-top: 0.75rem;
+    font-size: 0.85rem;
+    color: #666;
+  }
+  
+  /* ===============================
+     Callout
+  ================================ */
+  .articleCallout {
+    background: linear-gradient(135deg, #7a0f0f, #b52b2b);
+    color: white;
+    padding: 2rem;
+    border-radius: 16px;
+    margin: 3rem 0;
+    font-weight: 500;
+    text-align: left;
+  }
+  

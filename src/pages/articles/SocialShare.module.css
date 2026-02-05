@@ -1,0 +1,55 @@
+.socialContainer {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    margin: 20px 0;
+  }
+  
+  .iconButton {
+    background: none;
+    border: none;
+    padding: 10px; /* เพิ่มพื้นที่กดให้ใหญ่ขึ้นนิดนึง */
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #c7c7c7; /* สีตั้งต้น (สีเทา) */
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1); /* ปรับ transition ให้นุ่มขึ้น */
+    border-radius: 50%;
+  }
+  
+  /* คงเหลือไว้แค่ effect ลอยขึ้น */
+  .iconButton:hover {
+    transform: translateY(-3px);
+  }
+  
+  .icon {
+    width: 20px;
+    height: 20px;
+  }
+  
+  /* --- เพิ่มสีเฉพาะแบรนด์ตอน Hover --- */
+  
+  /* Facebook Blue */
+  .facebook:hover {
+    color: #1877F2;
+    background-color: rgba(24, 119, 242, 0.1); /* สีพื้นหลังฟ้าจางๆ */
+  }
+  
+  /* X (Formerly Twitter) Black */
+  .x:hover {
+    color: #000000;
+    background-color: rgba(0, 0, 0, 0.08); /* สีพื้นหลังเทาเข้มจางๆ */
+  }
+  
+  /* LinkedIn Blue */
+  .linkedin:hover {
+    color: #0A66C2;
+    background-color: rgba(10, 102, 194, 0.1);
+  }
+  
+  /* Copy Link (Generic Dark/Green) */
+  .linkButton:hover {
+    color: #2e7d32; /* ใช้สีเขียวสื่อถึงความสำเร็จในการก๊อปปี้ */
+    background-color: rgba(46, 125, 50, 0.1);
+  }

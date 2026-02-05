@@ -1,0 +1,261 @@
+/* === Full-bleed Section (Banner Only) === */
+/* ทำให้ section นี้กว้างเต็มจอ แม้ว่าภายในหน้าเว็บจะถูกจำกัดความกว้างด้วย .container */
+.heroFullBleed {
+    width: 100vw; /* กำหนดความกว้างเท่ากับ viewport เต็ม */
+    position: relative; /* ให้สามารถใช้ left/right เพื่อดึงออกจาก container ได้ */
+    left: 50%; /* ขยับจุดเริ่มต้น element ไปกึ่งหน้าจอ */
+    right: 50%;
+    margin-left: -50vw; /* ดึงกลับไปทางซ้ายครึ่งหนึ่งของ viewport → ทำให้เต็มจอจริง */
+    margin-right: -50vw; /* ดึงขวาเช่นกัน เผื่อ layout ฝั่งขวา */
+    overflow: hidden; /* ป้องกันไม่ให้เนื้อหาล้นขอบ */
+}
+
+/* === Banner Image === */
+/* จัดรูปให้เต็ม section และครอบพื้นที่สวยงาม */
+.heroImg {
+    display: block; /* เอา white-space ของ inline element ออก */
+    width: 100%; /* ขยายให้เต็มพื้นที่ของ heroFullBleed */
+    height: 620px; /* ความสูงของแบนเนอร์ */
+    object-fit: cover; /* ครอบรูปพอดีแบบไม่เบี้ยว */
+    max-width: none; /* ปิดการจำกัด max-width ที่มาจาก .img-fluid ใน bootstrap */
+}
+.productbanner{
+    margin: 2.5rem 0;
+}
+.productBannerImg{
+  background: #d60000 !important; 
+  border-radius: 16px;
+  border: 3.5px solid rgba(216, 149, 3, 0.1); 
+    height: 25rem;
+    width: 100%;
+    box-shadow: 
+    0 4px 12px rgba(0, 0, 0, 0.205),      /* เงาข้างนอกเดิม */
+    inset 0 2px 88px rgba(3, 179, 120, 0.027),       /* เงาเข้าด้านในด้านบน */
+    inset 0 -2px 88px rgba(107, 107, 107, 0.082);      /* เงาเข้าด้านในด้านล่าง */
+}
+/* === Caption area (พื้นที่วางข้อความบนรูป) === */
+/* ทำตำแหน่งให้ caption ครอบเต็มความสูงของแบนเนอร์ และจัดข้อความให้อยู่กลางแนวตั้ง */
+.captionWrapper {
+    position: absolute; /* ให้ทับอยู่บนรูปภาพ */
+    top: 0;
+    bottom: 0; /* ครอบตั้งแต่บนสุดถึงล่างสุด */
+    display: flex; /* เพื่อให้ใช้ align-items ได้ */
+    align-items: center; /* จัดข้อความให้กลางแนวตั้ง */
+    z-index: 2; /* อยู่เหนือภาพ */
+    pointer-events: none; /* กันไม่ให้คลิกโดนบริเวณนี้ทั้งหมด (แต่ captionInner จะ override) */
+}
+
+/* ทำให้เนื้อหาใน caption สามารถคลิกได้ */
+.captionInner {
+  height: 100%;
+    pointer-events: auto; /* override เพื่อให้ปุ่มและลิงก์คลิกได้ */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-end;
+    padding: 100px 0;
+}
+.captionInner p{
+ font-size: .8rem;
+}
+.btnBanner{
+  border: 2px solid #ffffff;
+  color: white;
+}
+.btnBanner:hover{
+  background-color: #d60000;
+}
+.readMoreBtn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 2.5rem;
+    width: 6rem;   
+    border-radius: 16px;
+    color: #ffffff;
+    transition: 0.25s ease;
+    font-weight: 600;
+    font-size: .8rem;
+    text-decoration: none;
+    background: linear-gradient(180deg, var(--ns-primary), rgba(114, 11, 11, 0.822));
+  }
+  .readMoreBtn:hover {
+    background: var(--ns-primary-hover);
+    color: #0d1b3d;
+  }
+  .sectionContainer {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    max-width: 1200px;   /* 🔥 คุมความกว้าง */
+    margin: 0 auto;      /* จัดกลาง */
+    padding: 1rem 0px;     /* กันชนขอบจอ */
+    overflow-x: hidden;  /* 🔒 กันล้น */
+  }
+  .servicesGrid {   
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: minmax(270px, auto)
+    minmax(270px, auto)
+    minmax(210px, auto);
+    grid-template-areas:
+      "big topMid topMid topSmall"
+      "big mid1   mid2   mid3"
+      "bottomL bottomL bottomR bottomR"; 
+    gap: 8px;
+  }
+  /* ---------- base ---------- */
+  .card {
+    display: flex;
+
+  }
+  
+  .card > * {
+    width: 100%;
+    height: 100%;
+  }
+  
+  /* ---------- position ---------- */
+  .pos1 {
+    grid-area: big;
+    
+  }
+  
+  .pos2 {
+    grid-area: topMid;   
+  }
+  
+  .pos3 {
+    grid-area: topSmall;
+  }
+  
+  .pos4 {
+    grid-area: mid1;
+  }
+  
+  .pos5 {
+    grid-area: mid2;
+  }
+  
+  .pos6 {
+    grid-area: mid3;
+  }
+  
+  .pos7 {
+    grid-area: bottomL;
+  }
+  
+  .pos8 {
+    grid-area: bottomR;
+  }  
+
+  @media (max-width: 992px) {
+    .servicesGrid {
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-areas:
+        "big big"
+        "topMid topSmall"
+        "mid1 mid2"
+        "mid3 mid3"
+        "bottomL bottomR";
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .servicesGrid {
+      grid-template-columns: 1fr;
+      grid-template-areas:
+        "big"
+        "topMid"
+        "topSmall"
+        "mid1"
+        "mid2"
+        "mid3"
+        "bottomL"
+        "bottomR";
+    }
+  }  
+
+  .artSectionContainer{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    max-width: 1200px;   /* 🔥 คุมความกว้าง */
+    margin: 0 auto;      /* จัดกลาง */
+    padding: 1rem 0px;     /* กันชนขอบจอ */
+    overflow-x: hidden;  /* 🔒 กันล้น */
+  }
+  .artServicesGrid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: minmax(270px, auto)
+    minmax(270px, auto)
+    minmax(210px, auto)
+    minmax(270px, auto);
+    grid-template-areas:
+      "big big mid1 mid2"
+      "big big wide1 wide1"
+      "big big wide2 wide2"
+      "mid3 mid4 mid5 mid6"; 
+    gap: 5px;
+  }
+  /* ---------- position ---------- */
+  .art1 {
+    z-index: 2;
+    grid-area: big;
+    
+  }
+  
+  .art2 {
+    z-index: 5;
+    grid-area: wide1;   
+  }
+  
+  .art3 {
+    z-index: 6;
+    grid-area: wide2;
+  }
+  
+  .art4 {
+    z-index: 3;
+    grid-area: mid1;
+  }
+  
+  .art5 {
+    z-index: 4;
+    grid-area: mid2;
+  }
+  .art6 {
+    z-index: 7;
+    grid-area: mid3;
+  }
+  .art7 {
+    z-index: 8;
+    grid-area: mid4;
+  }
+  .art8 {
+    z-index: 9;
+    grid-area: mid5;
+  }
+  .art9 {
+    z-index: 10;
+    grid-area: mid6;
+  }
+
+@media (min-width: 1280px) {
+    .mainContainer {
+      max-width: 1180px !important;
+    }
+  }
+
+/* === Responsive === */
+/* ปรับความสูงของแบนเนอร์บนมือถือ */
+@media (max-width: 768px) {
+    .heroImg {
+        height: 280px; /* ลดความสูงให้พอดีมือถือ */
+    }
+}

@@ -1,0 +1,71 @@
+@import "../../../styles/theme.css";
+.aboutSection {
+  padding: 10px 0;
+  background: rgba(255, 255, 255, 0);
+  
+  font-weight: 500;
+}
+
+.contentWrapper {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.textColumn {
+  flex: 1;
+}
+
+.title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #ffffff, #ffffff);
+  -webkit-background-clip: text;
+  color: transparent;
+  text-shadow: 
+    0 4px 12px rgba(85, 11, 11, 0.452)      /* เงาข้างนอกเดิม */
+   
+}
+
+.description {
+  font-size: 1rem;
+  color: white;
+  line-height: 1.7;
+  opacity: 0.9;
+  margin-bottom: 25px;
+}
+
+.readMoreBtn {
+  display: inline-block;
+  padding: 10px 24px;
+  border-radius: 8px;
+  border: 1px solid #ff4d4d;
+  color: #ffffff;
+  transition: 0.25s ease;
+  font-weight: 600;
+  text-decoration: none;
+  background-color: var(--ns-primary);
+}
+
+.readMoreBtn:hover {
+  background: #ff4d4d;
+  color: #0d1b3d;
+}
+
+.imageColumn {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.image {
+  width: 100%;
+  max-width: 480px;
+  border-radius: 8px;
+}

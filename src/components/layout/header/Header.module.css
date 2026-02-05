@@ -1,0 +1,498 @@
+@import "../../../styles/theme.css"; /* header */
+.header {
+  /* ปรับตามต้องการ */
+  height: auto;
+}
+/* อย่าใส่ transition แค่บน .navCont ถ้า transform อยู่ที่ .compactNav */
+.navCont {  
+  background: linear-gradient(
+    180deg,
+    var(--ns-primary),
+    rgb(119, 14, 14)
+    
+  );
+  /* ถ้าต้องการ transition ของ background ก็เก็บไว้ แต่ transform ต้องมี transition บนตัวที่ใช้ transform */
+  transition: transform 280ms var(--ns-transition);
+}
+
+/* compactNav: fixed, เริ่มจากบนสุด (ปิด) และ slide ลงเมื่อ .show ถูกเซ็ต */
+.compactNav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  height: auto;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(4px);
+  box-shadow: 0 6px 18px rgba(11, 92, 75, 0.08);
+
+  /* ทำการเปลี่ยน transform ที่นี่ -> ต้องมี transition ที่ตัวนี้ */
+  transform: translateY(-110%); /* -110% ให้แน่ใจว่าหลุดพ้น (สูงกว่า header) */
+  transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1), opacity 220ms ease;
+  opacity: 0;
+  will-change: transform, opacity;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  transform-origin: top center;
+}
+
+/* เมื่อ show ให้เลื่อนลงมาและปรากฏ */
+.compactNav.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* ปรับให้ fullHead และ compHead มี height ชัดเจน (เพื่อคำนวณระยะ) */
+.fullHead {
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  height: 446px;
+}
+.full{  
+
+}
+.buttomNav {
+  display: flex; 
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.compHead {
+  display: flex;  
+  height: 70px;
+  padding: 0 15rem !important; 
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.headContainer { 
+  display: flex; 
+  padding: 1rem 8rem;
+}
+
+.brand {
+  flex-grow: 1;
+  width: auto;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;  
+}
+.logoFullImg {
+  max-width: 12rem;
+  max-height: 12rem;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 2rem 0;
+  filter: drop-shadow(0 12px 84px rgba(1, 54, 35, 0.329))
+          drop-shadow(0 6px 62px rgba(2, 49, 29, 0.288));
+}
+.logoImg {
+  width: 24px;
+  height: 24px;
+  object-fit: cover;
+  border-radius: 8px;  
+}
+.titleWrap {
+  line-height: 1;
+}
+.title {
+  font-weight: 700;
+  color: var(--ns-accent);
+  font-size: 0.98rem;
+}
+.subtitle {
+  font-size: 0.75rem;
+  color: var(--ns-muted);
+} /* controls group (desktop) */
+.controls {
+  flex-grow: 2;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: .5vw .5vw .5vw 1vw;
+} /* small label */
+.groupLabel {
+  font-size: 0.78rem;
+  color: var(--ns-muted);
+  margin-right: 0.35rem;
+} /* segmented control (shared style) */
+.segment {
+  display: inline-flex;
+  background: linear-gradient(180deg, #fff, #fbfbfb);
+  border-radius: 10px;
+  padding: 3px;
+  box-shadow: 0 6px 20px rgba(11, 92, 75, 0.04);
+  border: 1px solid rgba(11, 92, 75, 0.06);
+}
+.segmentBtn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 4rem;
+  height: 2rem;
+  appearance: none;
+  border: none;
+  background: transparent;
+  padding: 7px 10px;
+  border-radius: 8px;
+  font-size: 0.75rem;
+  color: var(--ns-primary);
+  cursor: pointer;
+  transition: all 160ms var(--ns-transition);
+} /* hover uplift */
+.segmentBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(11, 92, 75, 0.06);
+} 
+.segment.full {  
+  background: linear-gradient(180deg, rgba(156, 41, 41, 0.322), #a32b2b49);  
+}
+.size{
+  
+}
+.segment.full.size {  
+  background: linear-gradient(180deg, rgba(20, 103, 172, 0.411), #0772ca49);  
+}
+
+.segmentBtn.size {  
+  color: var(--ns-accent);  
+}
+.segmentBtn.full {  
+  color: var(--ns-bg);  
+} /* hover uplift */
+.segmentBtn.full:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(11, 92, 75, 0.06);
+}/* active primary (device) */
+.active {
+  color: #fff;
+  background: linear-gradient(
+    180deg,
+    var(--ns-primary),
+    rgb(95, 19, 19)
+  );
+  box-shadow: 0 10px 28px rgba(11, 92, 75, 0.14);
+}
+.comp{
+  
+}
+.active.comp {
+  background: linear-gradient(
+    180deg,
+    var(--ns-primary),
+    rgb(192, 48, 48)
+  );
+ 
+} /* active secondary (size) */
+.activeSecondary {
+  color: #fff;
+  background: linear-gradient(180deg, var(--ns-accent), rgba(24, 67, 105, 0.95));
+  box-shadow: 0 10px 24px rgba(19, 101, 139, 0.12);
+}
+.activeSecondary.segmentBtn.size {
+  color: #fff;
+  background: linear-gradient(180deg, var(--ns-accent), rgba(32, 76, 112, 0.95));
+  box-shadow: 0 10px 24px rgba(139, 69, 19, 0.12);
+}  
+/* menu styles */
+.menuCont {
+  flex-grow: 1;
+  width: auto;
+  display: flex;
+  color: white;
+  align-items: center !important;
+  justify-content: center !important;
+} 
+.menu {
+  display: flex;
+  padding:.5vw .5vw .5vw 1vw;
+  margin:.5vw 1vw .5vw .5vw;
+  color: white;
+  align-items: center !important;
+  justify-content: flex-end;
+  
+} 
+.navItem:hover{
+  background: var(--ns-primary-hover);
+  color: var(--ns-primary);
+  transform: translateY(-2px);
+}
+.navItem{  
+  border-radius: 12px;
+  padding: .3rem .5rem !important;
+  margin: .1rem; 
+  font-weight: 500; 
+  font-size: .9rem;
+}
+.navItem:focus{  
+  color: white;
+  transform: translateY(-2px);
+}
+.navItemComp{  
+  color: var(--ns-primary);
+}
+.navItem.navItemComp:hover{
+  background: var(--ns-primary-hover);
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* nav-link */
+.searchBox{
+  width: 20rem;
+  margin: 1rem;
+  display: flex;
+  align-self: center;
+}
+.wrapper {
+  flex-grow: 3;
+  position: relative;
+  width: 5rem;
+  overflow: hidden;
+  border-radius: 10rem;
+  margin: .5vw 1vw .5vw 1vw;  
+  /* ไม่ใส่ background ตรงนี้อีก */
+  background: transparent;
+}
+.wrapper.large{
+  width: 20rem;
+}
+/* overlay สีเขียวเบลอ — อยู่ใต้ input แต่เหนือหน้าเพจ */
+.wrapper::before {
+  content: "";
+  position: absolute;
+  inset: 0; /* top:0; right:0; bottom:0; left:0; */
+  z-index: 1; /* ต่ำกว่า input (input จะ z-index:2) */
+  pointer-events: none; /* อย่าไปรบกวนการคลิก */
+  /* overlay สีที่ต้องการ (ปรับ alpha) */
+  background: rgba(192, 48, 48, 0.288);
+  /* ถ้าต้องการเบลอแบบ glass ให้ใช้ backdrop-filter บน pseudo-element */
+  /* เบลอจะทำงานบนสิ่งที่อยู่ด้านหลัง pseudo-element (คือหน้าเพจ) */
+  -webkit-backdrop-filter: blur(6px); /* safari */
+}
+.wrapper.large::before {  
+  background: rgb(255, 255, 255);
+
+}
+/* input ต้องอยู่ด้านบน */
+.input {
+  position: relative;
+  z-index: 2;              /* อยู่เหนือ ::before */
+  width: 100%;
+  height: 2.3rem;
+  padding: 12px 48px 12px 18px;
+  font-size: .8rem;
+  font-weight: 500;
+  border-radius: 10rem;
+  outline: none;
+  border: 2px solid rgba(212, 128, 128, 0.247);
+  /* โปร่งใสจริงๆ เพื่อให้เห็นหน้าเพจด้านหลังผ่าน overlay */
+  background: transparent;
+  /* ถ้าต้องการเงาบน input */
+  box-shadow:
+    0 4px 12px rgba(0, 0, 0, 0.08),
+    0 1px 3px rgba(0, 0, 0, 0.05);
+}
+.input.large{
+  height: 3rem;
+  font-size: 1rem;
+  font-weight: 500;
+}
+.input::placeholder {
+  color: #ffffff;
+  opacity: 1;
+}
+.input.large::placeholder {
+  color:  var(--ns-primary);
+  opacity: 1;
+}
+.wrapper:focus-within {
+  outline: 3px solid rgba(102, 102, 102, 0.11);
+}
+.input:focus {
+  /* เพิ่มแสงเล็กน้อยเหนือ overlay เพื่อให้ข้อความอ่านง่าย */
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: none; /* ไม่จำเป็น แต่ปลอดภัยไว้ */
+  border: 3px solid  var(--ns-primary-hover);  
+}
+.input:hover {
+  /* เพิ่มแสงเล็กน้อยเหนือ overlay เพื่อให้ข้อความอ่านง่าย */
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: none; /* ไม่จำเป็น แต่ปลอดภัยไว้ */
+  border: 3px solid  var(--ns-primary-hover);
+}
+
+
+.button {
+  position: absolute;
+  z-index: 3; /* อยู่บนสุด */
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  cursor: pointer;
+  background: transparent;
+  color: white;
+  border: none;  
+}
+.button.large{
+  color: rgb(180, 53, 53);
+}
+.buttonSearch{
+  font-size: 1rem; 
+}
+.buttonSearch.large{
+  font-size: 1.5rem; 
+}
+.button:hover {
+  opacity: 1;
+}
+.nav-link {
+  color: rgba(92, 11, 11, 0.92);
+  padding: 0.55rem 0.8rem;
+  border-radius: 8px;
+  transition: background 160ms var(--ns-transition), transform 140ms ease;
+  font-weight: 500;
+}
+.nav-link:hover {
+  background: rgba(11, 92, 75, 0.06);
+  transform: translateY(-2px);
+} /* active nav link */
+.activeNav {
+  background: linear-gradient(
+    90deg,
+    rgba(92, 11, 11, 0.95),
+    rgba(92, 11, 11, 0.85)
+  );
+  color: #fff !important;
+  border-radius: 10px;
+  padding: 8px 14px;
+  box-shadow: 0 6px 20px rgba(11, 92, 75, 0.04);
+  border: 1px solid rgba(11, 92, 75, 0.06);
+} 
+/* dropdown */
+.navDropdownToggle::after {
+  margin-left: 0.45rem;
+}
+.dropdownMenu {
+  min-width: 220px;
+  border-radius: 10px;
+  padding: 0.4rem;
+  box-shadow: 0 10px 30px rgba(11, 92, 75, 0.08);
+  border: 1px solid rgba(11, 92, 75, 0.06);
+  background: linear-gradient(180deg, #fff, #fbfdfc);
+}
+.dropdown-item {
+  padding: 0.5rem 0.9rem;
+  border-radius: 8px;
+}
+.dropdown-item:hover {
+  background: linear-gradient(
+    90deg,
+    rgba(11, 92, 75, 0.06),
+    rgba(139, 69, 19, 0.02)
+  );
+} /* CTA button */
+.cta {
+  background: linear-gradient(
+    180deg,
+    var(--ns-accent),
+    rgba(19, 81, 139, 0.95)
+  );
+  color: white !important;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-weight: 600;
+  box-shadow: 0 10px 30px rgba(139, 69, 19, 0.12);
+}
+.cta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 40px rgba(139, 69, 19, 0.18);
+} /* toggler simple lines */
+.navbar-toggler {
+  border: none;
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(11, 92, 75, 0.04);
+  border-radius: 8px;
+}
+.navbar-toggler:hover {
+  background: rgba(11, 92, 75, 0.06);
+}
+.navbar-toggler-icon {
+  display: block;
+  width: 20px;
+  height: 14px;
+  position: relative;
+}
+.navbar-toggler-icon::before,
+.navbar-toggler-icon::after,
+.navbar-toggler-icon span {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--ns-primary);
+}
+.navbar-toggler-icon::before {
+  top: 0;
+}
+.navbar-toggler-icon span {
+  top: 6px;
+}
+.navbar-toggler-icon::after {
+  bottom: 0;
+} /* accessibility focus */
+.navbar .nav-link:focus,
+.navbar .dropdown-item:focus,
+.navbar-toggler:focus,
+.cta:focus,
+.navItem:focus,
+.segmentBtn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 5px rgba(11, 92, 75, 0.08);
+} /* responsive adjustments */
+@media (min-width: 1200px) {
+  .headContainer {
+    max-width: 100% !important;
+  }
+}
+@media (max-width: 991.98px) {
+  .controls {
+    display: none;
+  } /* hide big controls on tablet/mobile, they appear inside collapse */
+  .headContainer.compHead{
+    padding: 0 5rem !important;
+  }
+  .wrapper {
+    margin: .5vw 10vw .5vw 10vw;  
+  }
+}
+@media (max-width: 767.98px) {
+  .brandText {
+    display: none;
+  } /* show only logo on tiny screens */
+  .title {
+    font-size: 0.9rem;
+  }
+  .subtitle {
+    display: none;
+  }
+  .wrapper {
+    margin: .5vw 5vw .5vw 5vw;  
+  }
+}
